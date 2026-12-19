@@ -227,6 +227,7 @@
             <button class="cat-btn" onclick="switchCategory('VIETNAMESE MOVIES', this)">VIETNAMESE MOVIES</button>
             <button class="cat-btn" onclick="switchCategory('SERIES', this)">SERIES</button>
             <button class="cat-btn" onclick="switchCategory('BANGLADESHI SERIES', this)">BANGLADESHI SERIES</button>
+            <button class="cat-btn" onclick="switchCategory('INDIAN BANGLA SERIES', this)">INDIAN BANGLA SERIES</button>
             <button class="cat-btn" onclick="switchCategory('INDIAN SERIES', this)">INDIAN SERIES</button>
             <button class="cat-btn" onclick="switchCategory('KOREAN SERIES', this)">KOREAN SERIES</button>
             <button class="cat-btn" onclick="switchCategory('Indian', this)">Indian</button>
@@ -275,7 +276,7 @@
       // and joined into ONE list (Gist 1 channels first, then Gist 2 channels).
       var dataSourceUrls = [
         "https://gist.githubusercontent.com/ayonpaulofficial-bit/52925b7545991dbe9aa7d2061b5e26ce/raw/sdyt1.m3u?cb=" + cacheBuster,
-        "https://gist.githubusercontent.com/ayonpaulofficial-bit/d6aa48ac8773c4396a5384e44de25344/raw/13412c4633b31625db08fc549af3ec3ce03aa98d/sdyt2.m3u?cb=" + cacheBuster
+        "https://gist.githubusercontent.com/ayonpaulofficial-bit/d6aa48ac8773c4396a5384e44de25344/raw/sdyt2.m3u?cb=" + cacheBuster
       ];
       var CACHE_KEY = "amsprm_playlist_v1";
       var LOAD_TIMEOUT = 20000;   // live channel must start within 20s, otherwise retry
@@ -361,14 +362,14 @@
         "indian bangla movies", "bangladeshi movies", "malayalam movies", "tamil movies",
         "telugu movies", "hindi movies", "korean movies", "chinese movies",
         "japanese movies", "thai movies", "vietnamese movies",
-        "series", "bangladeshi series", "indian series", "korean series"
+        "series", "bangladeshi series", "indian bangla series", "indian series", "korean series"
       ];
 
       // Sections that behave like a series list (one card per series, like a playlist).
       // A section also becomes a series section AUTOMATICALLY when its items have
       // series="..." in the playlist - so you can add new series sections in the
       // Gist later without editing this file. ('All' never shows series cards.)
-      var SERIES_CATS = ["bangladeshi movies","series", "bangladeshi series", "indian series", "korean series"];
+      var SERIES_CATS = ["bangladeshi movies","series", "bangladeshi series", "indian bangla series", "indian series", "korean series"];
 
       // NEW: how many movie cards sit side by side in ONE row inside the movie sections:
       //   1 = one long full-width card per row (posters big and readable - default now)

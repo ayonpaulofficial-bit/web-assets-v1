@@ -199,6 +199,7 @@
             <button class="cat-btn" onclick="switchCategory('MR Bean Movies', this)">MR Bean Movies</button>
             <button class="cat-btn" onclick="switchCategory('Mr Bean Cartoon', this)">Mr Bean Cartoon</button>
             <button class="cat-btn" onclick="switchCategory('Spiritual', this)">Spiritual</button>
+            <button class="cat-btn" onclick="switchCategory('SPIRITUAL MOVIES', this)">SPIRITUAL MOVIES</button>
             <button class="cat-btn" onclick="switchCategory('Bangla News', this)">Bangla News</button>
             <button class="cat-btn" onclick="switchCategory('International News', this)">International News</button>
             <button class="cat-btn" onclick="switchCategory('Movies', this)">Movies</button>
@@ -387,22 +388,35 @@
       // Sections that use the NEW horizontal card: movie poster on the LEFT 1/3,
       // movie name on the RIGHT 2/3, and a duration badge on the poster.
       // Add or remove section names here (lowercase). 'All' always keeps the old cards.
-      var HORIZONTAL_CATS = [
-        "cartoon movies","the tom & jerry show","tom and jerry tales (2006–2008)","films","tom and jerry in new york (2021)","tom & jerry singapore (2023)","tom & jerry (1940-1993)","tom & jerry movies","mr bean movies", "sci fi movies", "space movies", "time travel movies", "ai & robot movies",
-        "survival movies", "action movies", "adventure movies", "comedy movies",
-        "mystery & thriller movies", "historical movies", "horror movies",
-        "indian bangla movies", "bangladeshi movies", "malayalam movies", "tamil movies",
-        "telugu movies", "hindi movies", "korean movies", "chinese movies",
-        "japanese movies", "thai movies", "vietnamese movies",
-        "series", "bangladeshi series", "indian bangla series", "indian series", "korean series"
-      ];
+var HORIZONTAL_CATS = [
+    "cartoon movies", "the tom & jerry show", "tom and jerry tales (2006–2008)", "films",
+    "tom and jerry in new york (2021)", "tom & jerry singapore (2023)", "tom & jerry (1940-1993)",
+    "tom & jerry movies", "mr bean movies", "spiritual movies",
+
+    "sci fi movies", "space movies", "time travel movies", "ai & robot movies",
+    "survival movies", "action movies", "adventure movies", "comedy movies",
+    "mystery & thriller movies", "historical movies", "horror movies",
+
+    "indian bangla movies", "bangladeshi movies", "malayalam movies", "tamil movies",
+    "telugu movies", "hindi movies", "korean movies", "chinese movies",
+    "japanese movies", "thai movies", "vietnamese movies",
+
+    "series", "bangladeshi series", "indian bangla series", "indian series",
+    "korean series", "spanish series", "australian series", "german series",
+    "canadian series", "japanese series", "french series", "dutch series",
+    "brazilian series", "turkish series", "belgian series", "arabic series",
+    "danish series", "thai series", "mexican series", "finnish series",
+    "italian series", "argentine series", "polish series", "new zealand series",
+    "filipino series", "south african series", "czech series", "irish series",
+    "colombian series", "portuguese series", "other series"
+];
 
       // Sections that behave like a series list (one card per series, like a playlist).
       // A section also becomes a series section AUTOMATICALLY when its items have
       // series="..." in the playlist - so you can add new series sections in the
-      // Gist later without editing this file. ('All' never shows series cards.)
-      var SERIES_CATS = ["bangladeshi movies","series", "bangladeshi series", "indian bangla series", "indian series", "korean series"];
-
+      // Gist later without editing this file. ('All' never shows series cards.)      
+      var SERIES_CATS = ["bangladeshi movies", "series", "bangladeshi series", "indian bangla series", "indian series", "korean series", "spanish series", "australian series", "german series", "canadian series", "japanese series", "french series", "dutch series", "brazilian series", "turkish series", "belgian series", "arabic series", "danish series", "thai series", "mexican series", "finnish series", "italian series", "argentine series", "polish series", "new zealand series", "filipino series", "south african series", "czech series", "irish series", "colombian series", "portuguese series", "other series"
+];
       // NEW: how many movie cards sit side by side in ONE row inside the movie sections:
       //   1 = one long full-width card per row (posters big and readable - default now)
       //   2 = two cards per row (put 2 here to go back to the smaller cards)
